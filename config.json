@@ -1,0 +1,28 @@
+{
+    "application": {
+        "name": "Perl Shell",
+        "version": "1.0.0",
+        "description": "Web-based server management tool"
+    },
+    "server": {
+        "host": "127.0.0.1",
+        "port": 3000,
+        "workers": 1
+    },
+    "directories": {
+        "uploads": "./uploads",
+        "scripts": "./scripts",
+        "public": "./public"
+    },
+    "security": {
+        "max_upload_size": "10MB",
+        "allowed_extensions": [".pl", ".txt", ".log", ".conf", ".json", ".xml"],
+        "restricted_paths": ["/etc", "/var", "/usr", "/bin", "/sbin"]
+    },
+    "features": {
+        "file_manager": true,
+        "script_execution": true,
+        "file_upload": true,
+        "system_info": true
+    }
+}
